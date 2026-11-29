@@ -10,14 +10,15 @@
    <style>
       .main-container {
          display: flex;
+         flex-wrap: wrap;
+         gap: 32px;
       }
 
       .info-area {
-         flex: 1 auto;
+         flex: 1 1 256px;
       }
 
       .qr {
-         flex: 0 1 auto;
          text-align: right;
       }
    </style>
@@ -27,6 +28,35 @@
    <h1>hello gamer (devs) welcome to the official page for information about the indie game dev jam #1 hosted by igda
    </h1>
    <main class="main-container">
+      <div class="info-area">
+
+         <h2>theme: <b>handful of jam</b></h2>
+         <p>
+            this jam's theme is <b>handful of jam</b>! Ed and I have provided some <a href="downloads/hands.zip"
+               download="hands.zip">free assets</a>
+            that we've made, feel free to use them. No points will be awarded for using the hands.
+
+         </p>
+
+         <h3>speaking of points what's the deal with airplane food?</h3>
+         <p>
+            We've decided that we wanted to participate so there won't be any official judges. Instead, during the
+            closing
+            ceremonies we will have community voting in which we will all cast votes for each criterion.
+         </p>
+
+         <h3>what are the criterea? why am I hearing about this for the first time?</h3>
+         <p>
+            we will all be voting on:
+         <ul>
+            <li>Does it match the theme?</li>
+            <li>Is it fun?</li>
+            <li>Was it juicy?</li>
+            <li>Did the art make me consider my own mortality?</li>
+         </ul>
+         </p>
+      </div>
+
       <div class="info-area">
          <h2>information</h2>
 
@@ -74,38 +104,11 @@
       </div>
 
 
-      <div class="qr">
+      <div class="info-area qr">
          <h2>this is a link to this website</h2>
          <h3>(nik.horse/igda-game-jam-1.html)</h3>
-         <img src="invites/game-dev/gamejam.png" height="512px" width="512px">
+         <img src="invites/game-dev/gamejam.png" height="256px" width="256px">
       </div>
-   </main>
-
-   <main>
-      <h1>theme: <b>handful of jam</b></h1>
-      <p>
-         this jams theme is <b>handful of jam</b>! Ed and I have provided some <a href="downloads/hands.zip"
-            download="hands.zip">free assets</a>
-         that we've made, feel free to use them. No points will be awarded for using the hands.
-
-      </p>
-
-      <h2>speaking of points what's the deal with airplane food?</h2>
-      <p>
-         We've decided that we wanted to participate so there won't be any official judges. Instead, during the closing
-         ceremonies we will have community voting in which we will all cast votes for each criterion.
-      </p>
-
-      <h2>what are the criterea? why am I hearing about this for the first time?</h2>
-      <p>
-         we will all be voting on:
-      <ul>
-         <li>Does it match the theme?</li>
-         <li>Is it fun?</li>
-         <li>Was it juicy?</li>
-         <li>Did the art make me consider my own mortality?</li>
-      </ul>
-      </p>
    </main>
 
 </body>
