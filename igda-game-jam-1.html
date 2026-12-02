@@ -2,7 +2,7 @@
 <html lang="en-GB">
 
 <head>
-   <title>igda game jam 1</title>
+   <title>igda london game jam 1</title>
    <meta charset="UTF-8">
    <meta name="viewport" content="width=device-width, initial-scale=1">
    <link rel="icon" href="images/icon.png" type="image/ico" sizes="16x16">
@@ -15,11 +15,18 @@
       }
 
       .info-area {
+         display: flex;
+         flex-direction: column;
          flex: 1 1 256px;
+         padding: 8px;
       }
 
-      .qr {
-         text-align: right;
+      .text {
+         flex: 1 0 auto;
+      }
+
+      .banner {
+         flex: 0 1 auto;
       }
 
       .reverse {
@@ -34,112 +41,230 @@
       }
 
       .theme {
-         border: 7px dotted orange;
+         border: 7px dotted;
+      }
+
+      .orange {
+         border-color: orange;
+      }
+
+      .blue {
+         border-color: blue;
+      }
+
+      .red {
+         border-color: red;
+      }
+
+      .green {
+         border-color: green;
+      }
+
+      .hue-90 {
+         filter: hue-rotate(90deg);
+      }
+
+      .hue-270 {
+         filter: hue-rotate(270deg);
+      }
+
+      .blur {
+         filter: blur(15px);
+      }
+   </style>
+
+   <style type="text/css">
+      @keyframes banana-cursor {
+
+         0%,
+         12.4%,
+         100% {
+            cursor: url(invites/game-dev/dancing-banana/frame_000.cur) 0 0, auto;
+         }
+
+         12.5%,
+         24.9% {
+            cursor: url(invites/game-dev/dancing-banana/frame_001.cur) 0 0, auto;
+         }
+
+         25%,
+         37.4% {
+            cursor: url(invites/game-dev/dancing-banana/frame_002.cur) 0 0, auto;
+         }
+
+         37.5%,
+         49.9% {
+            cursor: url(invites/game-dev/dancing-banana/frame_003.cur) 0 0, auto;
+         }
+
+         50%,
+         62.4% {
+            cursor: url(invites/game-dev/dancing-banana/frame_004.cur) 0 0, auto;
+         }
+
+         62.5%,
+         74.9% {
+            cursor: url(invites/game-dev/dancing-banana/frame_005.cur) 0 0, auto;
+         }
+
+         75%,
+         87.4% {
+            cursor: url(invites/game-dev/dancing-banana/frame_006.cur) 0 0, auto;
+         }
+
+         87.5%,
+         99.9% {
+            cursor: url(invites/game-dev/dancing-banana/frame_007.cur) 0 0, auto;
+         }
+      }
+
+      body {
+         animation: banana-cursor 0.66666666666667s linear infinite forwards;
+         font-family: 'comicsansms', sans-serif;
       }
    </style>
 </head>
 
 <body>
-   <h1>hello gamer (devs) welcome to the official page for information about the indie game dev jam #1 hosted by igda
+   <h1>hello gamers, welcome to the #1 official page for information about the london indie game dev jam #1 hosted by
+      igda in london
    </h1>
    <main class="main-container">
-      <div class="info-area theme">
-         <img class="fit" src="invites/game-dev/starRow.gif">
+      <div class="info-area theme orange blur">
+         <img class="fit banner" src="invites/game-dev/starRow.gif">
 
-         <h2>
-            <img height="24px" src="invites/game-dev/pointingSpin.gif">
-            theme: <b>handful of jam</b>
-            <img height="24px" class="reverse" src="invites/game-dev/pointingSpin.gif">
-         </h2>
+         <div class="text">
+            <h2>
+               <img height="24px" src="invites/game-dev/pointingSpin.gif">
+               theme: <b>handful of jam</b>
+               <img height="24px" class="reverse" src="invites/game-dev/pointingSpin.gif">
+            </h2>
+
+            <p>
+               this jam's theme is <b>handful of jam</b>! Ed and I have provided some <a href="downloads/hands.zip"
+                  download="hands.zip">free assets</a>
+               that we've made, feel free to use them. No points will be awarded for using the hands.
+            </p>
+
+            <h3>
+               <img height="18px" src="invites/game-dev/handWave.gif">
+               speaking of points what's the deal with airplane food?
+               <img height="18px" class="reverse" src="invites/game-dev/handWave.gif">
+            </h3>
+            <p>
+               We've decided that we wanted to participate so there won't be any official judges. Instead, during the
+               closing
+               ceremonies we will have community voting in which we will all cast votes for each criterion.
+            </p>
+
+            <h3>
+               <img height="18px" src="invites/game-dev/creepystar.gif">
+               what are the criterea? why am I hearing about this for the first time?
+               <img height="18px" class="reverse" src="invites/game-dev/creepystar.gif">
+            </h3>
+            <p>
+               we will all be voting on:
+            <ul>
+               <li>Does it match the theme?</li>
+               <li>Is it fun?</li>
+               <li>Was it juicy?</li>
+               <li>Did the art make me consider my own mortality?</li>
+            </ul>
+            </p>
+         </div>
 
 
-         <p>
-            this jam's theme is <b>handful of jam</b>! Ed and I have provided some <a href="downloads/hands.zip"
-               download="hands.zip">free assets</a>
-            that we've made, feel free to use them. No points will be awarded for using the hands.
-
-         </p>
-
-         <h3>
-            <img height="18px" src="invites/game-dev/handWave.gif">
-            speaking of points what's the deal with airplane food?
-            <img height="18px" class="reverse" src="invites/game-dev/handWave.gif">
-         </h3>
-         <p>
-            We've decided that we wanted to participate so there won't be any official judges. Instead, during the
-            closing
-            ceremonies we will have community voting in which we will all cast votes for each criterion.
-         </p>
-
-         <h3>
-            <img height="18px" src="invites/game-dev/creepystar.gif">
-            what are the criterea? why am I hearing about this for the first time?
-            <img height="18px" class="reverse" src="invites/game-dev/creepystar.gif">
-         </h3>
-         <p>
-            we will all be voting on:
-         <ul>
-            <li>Does it match the theme?</li>
-            <li>Is it fun?</li>
-            <li>Was it juicy?</li>
-            <li>Did the art make me consider my own mortality?</li>
-         </ul>
-         </p>
-
-         <img class="fit" src="invites/game-dev/starRow2.gif">
+         <img class="fit banner" src="invites/game-dev/starRow2.gif">
       </div>
 
-      <div class="info-area">
-         <h2>information</h2>
+      <div class="info-area theme blue">
+         <img class="fit hue-90 banner" src="invites/game-dev/starRow.gif">
 
-         <p>
-            9th December - 1pm - Opening Ceremony
-         <ul>
-            <li>Theme announcement</li>
-            <li>Team matchmaking</li>
-         </ul>
+         <div class="text">
+            <h2>events</h2>
+            <p>
+               <img src="invites/game-dev/checkerflag.gif" height="16px">
+               <b>9th December - 1pm - Team Matching and Opening Ceremony</b>
+               <img src="invites/game-dev/checkerflag.gif" height="16px">
+            <ul>
+               <li>Theme announcement</li>
+               <li>Team matchmaking</li>
+            </ul>
 
-         16th December - 1pm - Showcase and Closing Ceremony
-         <ul>
-            <li>Bring your game on a laptop</li>
-            <li>Voting via stickers</li>
-            <li>Awards ceremony</li>
-         </ul>
+            <img src="invites/game-dev/tree.gif" height="16px">
+            <b> 10th December - 7pm - Good Game Dev Holiday Party</b>
+            <img src="invites/game-dev/tree.gif" height="16px">
+            <ul>
+               <li>
+                  <a
+                     href="https://www.eventbrite.co.uk/e/good-game-dev-club-festive-party-tickets-2004652243825?aff=ebdsoporgprofile">
+                     Eventbrite link
+                  </a>
+               </li>
+               <li>
+                  There will be a talk "Game Jams and the Art of Getting Some Sleep" during this party
+               </li>
+            </ul>
 
-         <b>NOTE: DO NOT COME TO LOADING BAR ON ANY OTHER DAY, WE ONLY HAVE THIS SPACE ON <u>WEDNESDAYS</u></b>
-         </p>
+            <img src="invites/game-dev/xbox.gif" height="16px">
+            <b>16th December - 1pm - Showcase and Closing Ceremony</b>
+            <img src="invites/game-dev/xbox.gif" height="16px">
+            <ul>
+               <li>Bring your game on a laptop</li>
+               <li>Voting via stickers</li>
+               <li>Awards ceremony</li>
+            </ul>
 
-         <h2>rules</h2>
-         <p>
-         <ul>
-            <li>Teams must be no bigger than 4 people</li>
-            <li>Game must be created entirely within the timeframe, and must reference the theme</li>
-            <li>Outside assets are OK</li>
-            <li>Don't stress out or go without sleep - it's a week long so you'll have time to fit it around other
-               activities!</li>
-            <li> Check your posture at 4pm every day</li>
-            <li>No generative AI</li>
-            <li>No adult content</li>
-         </ul>
-         </p>
+            <h2>NOTE: DO NOT COME TO LOADING BAR ON ANY OTHER DAY, WE ONLY HAVE THIS SPACE ON <u>WEDNESDAYS</u> (and
+               during
+               the festive party)</h2>
+            </p>
+         </div>
 
-         <h2>recommendations</h2>
-         <p>
-         <ul>
-            <li>Avoid online multiplayer games unless you really understand netcode. A week is not a lot of time to
-               implement fully functioning online play</li>
-            <li>Attempt to work with people with different skills!</li>
-            <li>Make your game enjoyable in under 10 minutes as many people tend to play for a small period</li>
-            <li>Get plenty of sleep</li>
-         </ul>
-         </p>
+         <img class="fit hue-90 banner" src="invites/game-dev/starRow2.gif">
       </div>
 
+      <div class="info-area theme red">
+         <img class="fit hue-270 banner" src="invites/game-dev/starRow.gif">
 
-      <div class="info-area qr">
-         <h2>this is a link to this website</h2>
-         <h3>(nik.horse/igda-game-jam-1.html)</h3>
-         <img src="invites/game-dev/gamejam.png" height="256px" width="256px">
+         <div class="text">
+            <h2>rules</h2>
+            <p>
+            <ul>
+               <li>Teams must be no bigger than 4 people</li>
+               <li>Game must be created entirely within the timeframe, and must reference the theme</li>
+               <li>Outside assets are OK</li>
+               <li>Don't stress out or go without sleep - it's a week long so you'll have time to fit it around other
+                  activities!</li>
+               <li> Check your posture at 4pm every day</li>
+               <li>No generative AI</li>
+               <li>No adult content</li>
+            </ul>
+            </p>
+
+            <h2>recommendations</h2>
+            <p>
+            <ul>
+               <li>Avoid online multiplayer games unless you really understand netcode. A week is not a lot of time to
+                  implement fully functioning online play</li>
+               <li>Attempt to work with people with different skills!</li>
+               <li>Make your game enjoyable in under 10 minutes as many people tend to play for a small period</li>
+               <li>Get plenty of sleep</li>
+            </ul>
+            </p>
+         </div>
+
+         <img class="fit hue-270 banner" src="invites/game-dev/starRow2.gif">
+      </div>
+
+      <div class="info-area qr theme green">
+         <img class="fit hue-270 banner" src="invites/game-dev/friendship.gif">
+         <div class="text">
+            <h2>this is a link to this website</h2>
+            <h3>(nik.horse/igda-game-jam-1.html)</h3>
+            <img src="invites/game-dev/gamejam.png" height="256px" width="256px">
+         </div>
+         <img class="fit hue-270 banner" src="invites/game-dev/friendship.gif">
       </div>
    </main>
 
