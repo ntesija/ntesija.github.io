@@ -19,6 +19,12 @@
          flex-direction: column;
          flex: 1 1 256px;
          padding: 8px;
+         background: white;
+      }
+
+      .title {
+         padding: 8px;
+         background: white;
       }
 
       .text {
@@ -42,6 +48,10 @@
 
       .theme {
          border: 7px dotted;
+      }
+
+      .purple {
+         border-color: purple;
       }
 
       .orange {
@@ -122,12 +132,32 @@
          animation: banana-cursor 0.66666666666667s linear infinite forwards;
          font-family: 'comicsansms', sans-serif;
       }
+
+      .white-stars {
+         background: url(invites/game-dev/white-stars.gif);
+      }
+
+      .green-stars {
+         background: url(invites/game-dev/green-stars.gif);
+      }
+
+      .rainbow {
+         background: url(invites/game-dev/rainbow-background.gif);
+      }
    </style>
 </head>
 
 <body>
-   <h1>hello gamers, welcome to the #1 official page for information about the london indie game dev jam #1 hosted by
-      igda in london
+   <h1 class="title theme purple">
+      <img height="32px" src="invites/game-dev/jam.gif">
+
+      hello gamers, welcome to the #1 official page for information about the #1 london
+      indie game
+      dev
+      jam #1
+      hosted by
+      igda in london's #1 bar (loading bar)
+      <img height="32px" src="invites/game-dev/jam.gif">
    </h1>
    <main class="main-container">
       <div class="info-area theme orange blur">
@@ -267,6 +297,16 @@
          <img class="fit hue-270 banner" src="invites/game-dev/friendship.gif">
       </div>
    </main>
+
+   <script>
+      const styles = [
+         'white-stars',
+         'green-stars',
+         'rainbow',
+      ];
+      const random = Math.floor(Math.random() * 3);
+      document.body.classList.add(styles[random]);
+   </script>
 
 </body>
 
